@@ -12,3 +12,6 @@ El modelo anterior presenta 2 tablas de hechos:
 En lo que a Historias de Variación Lenta respecta, el único caso en el que se consideró posible y pertinente implementar uno de los tipos de historia fue para la dimensión Localidad para el atributo población, dado que es la unica dimensión de la que se tienen datos para la misma localidad en dos momentos diferentes. Como se sabe que solo hay datos en dos momentos, dado que son 2 encuestas, se utilizó un tipo 2 para representar la historia.
 
 
+Tableros de Control:
+[Tableros](https://uniandes-my.sharepoint.com/:u:/g/personal/n_londonoc_uniandes_edu_co/ETv3H_Svdd1Ghmq1l77a1zgBauuxe5xcO8jiCxW3iJk9Yg?e=ta4Wpa)
+
